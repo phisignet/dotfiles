@@ -119,3 +119,10 @@ export EDITOR='nvim'
 #
 
 eval "$(starship init zsh)"
+
+_set_beam_cursor() {
+  echo -ne '\e[6 q'
+}
+precmd_functions+=(_set_beam_cursor)
+
+. "$HOME/.local/bin/env"
